@@ -32,11 +32,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 0,
+          "publishTimestamp": 1795936146,
           "source": {
             "type": "git",
             "url": "https://github.com/zry-2008/dsh-aigc-checker.git",
-            "commit": "0000000000000000000000000000000000000000"
+            "commit": "3bd2d8080a6d7b5a29daafe871b8044576ba02f2"
           },
           "engines": {}
         }
