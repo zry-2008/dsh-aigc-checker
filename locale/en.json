@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "AI writing-style check",
+    "description": "Paste Chinese prose into the panel to see sentence length, stock phrases, punctuation and paragraph spread scored item by item, so you can tell whether it reads like raw AI output and what to change. The statistical engine runs in the browser; the zhv3 model runs in a local service.",
+    "detail": "./docs/DETAIL.md"
+  }
+}
