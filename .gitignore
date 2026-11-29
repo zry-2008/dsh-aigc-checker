@@ -1,0 +1,7 @@
+# 打包时排除本地开发产物；发布仓库只包含插件代码与文档
+models/
+node_modules/
+*.part
+tools/
+*.orig
+.DS_Store
