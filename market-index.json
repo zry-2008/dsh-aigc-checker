@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "title": { "en": "AIGC Checker plugin index", "zh": "AI 文风检测插件索引" },
+  "description": { "en": "Personal plugin index for dsh-aigc-checker.", "zh": "dsh-aigc-checker 的个人插件索引。" },
+  "metadata": {
+    "categories": {
+      "writing": { "title": { "en": "Writing", "zh": "写作" } }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-aigc-checker",
+      "title": { "en": "AI writing-style check", "zh": "AI 文风检测" },
+      "description": {
+        "en": "Dual-engine detector for Chinese prose: a ten-item statistical engine plus the zhv3 deep learning model (ICLR 2024), with per-sentence detail and editing guidance.",
+        "zh": "中文文本双引擎 AI 痕迹检测：十项统计特征 + zhv3 深度学习模型（ICLR 2024），逐句明细与修改建议，纯本地运行。"
+      },
+      "icon": "icon.svg",
+      "author": "zry-2008",
+      "homepage": "https://github.com/zry-2008/dsh-aigc-checker",
+      "repository": {
+        "url": "https://github.com/zry-2008/dsh-aigc-checker"
+      },
+      "metadata": {
+        "category": "writing",
+        "keywords": ["aigc", "detector", "chinese", "writing"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 0,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/zry-2008/dsh-aigc-checker.git",
+            "commit": "0000000000000000000000000000000000000000"
+          },
+          "engines": {}
+        }
+      ]
+    }
+  ]
+}
