@@ -1,0 +1,3 @@
+- insert:
+    - id: aigc-checker
+      name: 'dsh-aigc-checker'
