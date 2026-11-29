@@ -1,0 +1,37 @@
+{
+  "name": "dsh-aigc-checker",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "中文 AI 文风检测面板：十项统计分项 + 本地 zhv3 深度学习模型，双引擎判定文本像不像 AI 直出，并给出具体到句的修改建议。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "model_server.cjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "dependencies": {
+    "onnxruntime-node": "1.31.1"
+  }
+}
